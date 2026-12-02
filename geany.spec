@@ -4,10 +4,10 @@
 Summary:	Small C editor using GTK2
 Name: 		geany
 Version: 	2.1
-Release: 	1
+Release: 	2
 License: 	GPLv2+
 Group: 		Development/C
-URL: 		https://geany.uvena.de/
+URL: 		https://www.geany.org
 Source0: 	http://download.geany.org/%{name}-%{version}.tar.bz2
 
 BuildRequires:	autoconf
